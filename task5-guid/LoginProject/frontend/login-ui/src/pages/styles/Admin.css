@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #f1f5f9;
+}
+
+.admin-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.admin-card {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  border: 1px solid #6d43c1;
+}
+
+.admin-title {
+  font-size: 2.3rem;
+  color: #dc2626; /* red for admin */
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.admin-welcome {
+  font-size: 1.2rem;
+  color: #475569;
+  margin-bottom: 20px;
+}
+
+.admin-name {
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.admin-box {
+  background: #fee2e2;
+  padding: 14px;
+  border-radius: 10px;
+  color: #1e293b;
+  font-size: 1rem;
+  border: 1px solid #fecaca;
+  margin-bottom: 12px;
+}
+
+.admin-label {
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.admin-badge {
+  margin-top: 20px;
+  padding: 12px;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  border-radius: 10px;
+  color: #166534;
+  font-weight: 500;
+}
+
+.admin-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  border: none;
+  background-color: black;
+  color: white;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.admin-btn:hover {
+  background-color: #111827;
+}
+
+
+.token-box {
+  margin-top: 20px;
+}
+
+.token-box h3 {
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.token-area {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  resize: none;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  color: #334155;
+}
+
+
+@media (max-width: 600px) {
+  .admin-card {
+    padding: 30px 22px;
+  }
+
+  .admin-title {
+    font-size: 2rem;
+  }
+}

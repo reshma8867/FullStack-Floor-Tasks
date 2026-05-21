@@ -1,0 +1,111 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Outfit', sans-serif;
+  background: #f1f5f9;
+}
+
+.dashboard-container{
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.dashboard-card{
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+  border: 1px solid #6d43c1;
+}
+
+.dashboard-title{
+  font-size: 2.3rem;
+  color: palegreen;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.welcome-text{
+  font-size: 1.2rem;
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+.user-name{
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.role-box{
+  background: #eff6ff;
+  padding: 14px;
+  border-radius: 10px;
+  color: #1e293b;
+  font-size: 1rem;
+  border: 1px solid #bfdbfe;
+}
+
+.role-label{
+  color: red;
+  font-weight: 600;
+}
+
+.success-text {
+  color: green;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.token-box {
+  margin-top: 20px;
+}
+
+.token-area {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  resize: none;
+}
+
+.logout-btn {
+  width: 100%;
+  padding: 10px;
+  margin-top: 20px;
+  cursor: pointer;
+  border: none;
+  background-color: black;
+  color: white;
+}
+
+.role-section{
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+}
+
+@media(max-width:600px){
+  .dashboard-card{
+    padding: 30px 22px;
+  }
+
+  .dashboard-title{
+    font-size: 2rem;
+  }
+
+  .welcome-text{
+    font-size: 1rem;
+  }
+}

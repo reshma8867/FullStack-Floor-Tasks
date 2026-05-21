@@ -1,0 +1,11 @@
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\bin\Debug\net10.0\AuthFlowEnterprise.Domain.deps.json
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\bin\Debug\net10.0\AuthFlowEnterprise.Domain.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\bin\Debug\net10.0\AuthFlowEnterprise.Domain.pdb
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.AssemblyInfoInputs.cache
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.AssemblyInfo.cs
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\refint\AuthFlowEnterprise.Domain.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\AuthFlowEnterprise.Domain.pdb
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Domain\obj\Debug\net10.0\ref\AuthFlowEnterprise.Domain.dll

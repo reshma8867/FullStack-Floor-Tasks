@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.form {
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  padding: 10px;
+}
+
+.button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+.error {
+  color: red;
+  margin: 0;
+}

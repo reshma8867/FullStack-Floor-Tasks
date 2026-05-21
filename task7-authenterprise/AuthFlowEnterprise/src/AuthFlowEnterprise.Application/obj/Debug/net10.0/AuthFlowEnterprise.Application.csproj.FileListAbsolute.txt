@@ -1,0 +1,15 @@
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\bin\Debug\net10.0\AuthFlowEnterprise.Application.deps.json
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\bin\Debug\net10.0\AuthFlowEnterprise.Application.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\bin\Debug\net10.0\AuthFlowEnterprise.Application.pdb
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\bin\Debug\net10.0\AuthFlowEnterprise.Domain.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\bin\Debug\net10.0\AuthFlowEnterprise.Domain.pdb
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.csproj.AssemblyReference.cache
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.AssemblyInfoInputs.cache
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.AssemblyInfo.cs
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlow.D7DE9FB3.Up2Date
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\refint\AuthFlowEnterprise.Application.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.pdb
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\ref\AuthFlowEnterprise.Application.dll

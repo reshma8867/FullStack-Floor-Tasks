@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AuthFlowEnterprise.API/AuthFlowEnterprise.API.csproj" />
+    <Project Path="src/AuthFlowEnterprise.Application/AuthFlowEnterprise.Application.csproj" />
+    <Project Path="src/AuthFlowEnterprise.Domain/AuthFlowEnterprise.Domain.csproj" />
+    <Project Path="src/AuthFlowEnterprise.Infrastructure/AuthFlowEnterprise.Infrastructure.csproj" />
+  </Folder>
+</Solution>
