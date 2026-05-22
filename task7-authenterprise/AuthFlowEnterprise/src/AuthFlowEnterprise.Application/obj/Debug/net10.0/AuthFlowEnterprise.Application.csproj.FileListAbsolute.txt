@@ -13,3 +13,4 @@ C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Appl
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\refint\AuthFlowEnterprise.Application.dll
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.pdb
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\ref\AuthFlowEnterprise.Application.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Application\obj\Debug\net10.0\AuthFlowEnterprise.Application.sourcelink.json

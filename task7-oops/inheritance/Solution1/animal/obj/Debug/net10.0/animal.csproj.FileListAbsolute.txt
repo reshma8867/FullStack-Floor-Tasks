@@ -1,0 +1,15 @@
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\bin\Debug\net10.0\animal.exe
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\bin\Debug\net10.0\animal.deps.json
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\bin\Debug\net10.0\animal.runtimeconfig.json
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\bin\Debug\net10.0\animal.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\bin\Debug\net10.0\animal.pdb
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.AssemblyInfoInputs.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.AssemblyInfo.cs
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.sourcelink.json
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\refint\animal.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.pdb
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\animal.genruntimeconfig.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\animal\obj\Debug\net10.0\ref\animal.dll

@@ -1,0 +1,15 @@
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\bin\Debug\net10.0\sbi.exe
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\bin\Debug\net10.0\sbi.deps.json
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\bin\Debug\net10.0\sbi.runtimeconfig.json
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\bin\Debug\net10.0\sbi.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\bin\Debug\net10.0\sbi.pdb
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.AssemblyInfoInputs.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.AssemblyInfo.cs
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.sourcelink.json
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\refint\sbi.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.pdb
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\sbi.genruntimeconfig.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\sbi\obj\Debug\net10.0\ref\sbi.dll

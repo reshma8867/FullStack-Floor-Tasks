@@ -1,0 +1,15 @@
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\bin\Debug\net10.0\mobile.exe
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\bin\Debug\net10.0\mobile.deps.json
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\bin\Debug\net10.0\mobile.runtimeconfig.json
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\bin\Debug\net10.0\mobile.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\bin\Debug\net10.0\mobile.pdb
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.AssemblyInfoInputs.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.AssemblyInfo.cs
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.sourcelink.json
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\refint\mobile.dll
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.pdb
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\mobile.genruntimeconfig.cache
+C:\teamsTask\task7-oops\abstraction\abstraction\mobile\obj\Debug\net10.0\ref\mobile.dll

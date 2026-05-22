@@ -1,0 +1,15 @@
+C:\teamsTask\task7-oops\encapsulation\bank\student\bin\Debug\net10.0\student.exe
+C:\teamsTask\task7-oops\encapsulation\bank\student\bin\Debug\net10.0\student.deps.json
+C:\teamsTask\task7-oops\encapsulation\bank\student\bin\Debug\net10.0\student.runtimeconfig.json
+C:\teamsTask\task7-oops\encapsulation\bank\student\bin\Debug\net10.0\student.dll
+C:\teamsTask\task7-oops\encapsulation\bank\student\bin\Debug\net10.0\student.pdb
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.AssemblyInfoInputs.cache
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.AssemblyInfo.cs
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.sourcelink.json
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.dll
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\refint\student.dll
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.pdb
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\student.genruntimeconfig.cache
+C:\teamsTask\task7-oops\encapsulation\bank\student\obj\Debug\net10.0\ref\student.dll

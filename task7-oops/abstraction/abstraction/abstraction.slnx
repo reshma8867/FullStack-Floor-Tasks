@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="animal/animal.csproj" />
+  <Project Path="mobile/mobile.csproj" />
+  <Project Path="sbi/sbi.csproj" />
+</Solution>

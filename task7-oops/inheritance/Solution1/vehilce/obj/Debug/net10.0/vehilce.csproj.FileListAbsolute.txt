@@ -1,0 +1,15 @@
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\bin\Debug\net10.0\vehilce.exe
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\bin\Debug\net10.0\vehilce.deps.json
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\bin\Debug\net10.0\vehilce.runtimeconfig.json
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\bin\Debug\net10.0\vehilce.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\bin\Debug\net10.0\vehilce.pdb
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.GeneratedMSBuildEditorConfig.editorconfig
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.AssemblyInfoInputs.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.AssemblyInfo.cs
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.csproj.CoreCompileInputs.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.sourcelink.json
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\refint\vehilce.dll
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.pdb
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\vehilce.genruntimeconfig.cache
+C:\teamsTask\task7-oops\inheritance\Solution1\vehilce\obj\Debug\net10.0\ref\vehilce.dll

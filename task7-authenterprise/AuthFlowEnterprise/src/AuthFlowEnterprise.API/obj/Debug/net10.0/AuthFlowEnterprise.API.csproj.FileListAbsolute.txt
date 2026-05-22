@@ -181,3 +181,4 @@ C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.API\
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.API\obj\Debug\net10.0\AuthFlowEnterprise.API.pdb
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.API\obj\Debug\net10.0\AuthFlowEnterprise.API.genruntimeconfig.cache
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.API\obj\Debug\net10.0\ref\AuthFlowEnterprise.API.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.API\obj\Debug\net10.0\AuthFlowEnterprise.API.sourcelink.json

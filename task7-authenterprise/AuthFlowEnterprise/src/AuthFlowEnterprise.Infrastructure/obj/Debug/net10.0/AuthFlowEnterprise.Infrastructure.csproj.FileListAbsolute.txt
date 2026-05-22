@@ -17,3 +17,4 @@ C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Infr
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Infrastructure\obj\Debug\net10.0\AuthFlowEnterprise.Infrastructure.pdb
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Infrastructure\obj\Debug\net10.0\AuthFlowEnterprise.Infrastructure.genruntimeconfig.cache
 C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Infrastructure\obj\Debug\net10.0\ref\AuthFlowEnterprise.Infrastructure.dll
+C:\teamsTask\task7-authenterprise\AuthFlowEnterprise\src\AuthFlowEnterprise.Infrastructure\obj\Debug\net10.0\AuthFlowEnterprise.Infrastructure.sourcelink.json
