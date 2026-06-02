@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SecureAuth.API/SecureAuth.API.csproj" />
+  <Project Path="SecureAuth.Application/SecureAuth.Application.csproj" />
+  <Project Path="SecureAuth.Domain/SecureAuth.Domain.csproj" />
+  <Project Path="SecureAuth.Infrastructure/SecureAuth.Infrastructure.csproj" />
+</Solution>

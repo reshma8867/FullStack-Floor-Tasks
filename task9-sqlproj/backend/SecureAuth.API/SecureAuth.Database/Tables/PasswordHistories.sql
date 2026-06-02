@@ -1,0 +1,12 @@
+﻿CREATE TABLE [dbo].[PasswordHistories]
+(
+    [Id] UNIQUEIDENTIFIER NOT NULL PRIMARY KEY,
+    [UserId] UNIQUEIDENTIFIER NOT NULL,
+    [PasswordHash] NVARCHAR(MAX) NOT NULL,
+    [CreatedAt] DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
+
+    CONSTRAINT [FK_PasswordHistories_Users]
+    FOREIGN KEY ([UserId])
+    REFERENCES [Users]([Id])
+    ON DELETE CASCADE
+)

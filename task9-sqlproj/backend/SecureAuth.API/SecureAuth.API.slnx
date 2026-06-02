@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="SecureAuth.API/SecureAuth.API.csproj" />
+  <Project Path="SecureAuth.Application/SecureAuth.Application.csproj" />
+  <Project Path="SecureAuth.Database/SecureAuth.Database.sqlproj" Id="b7632c22-51e6-4bae-9061-93c54ee23bd2">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="SecureAuth.Domain/SecureAuth.Domain.csproj" />
+  <Project Path="SecureAuth.Infrastructure/SecureAuth.Infrastructure.csproj" />
+</Solution>
